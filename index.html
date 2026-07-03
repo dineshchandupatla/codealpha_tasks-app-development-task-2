@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flashcard Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>📚 Flashcard Quiz App</h1>
+    <p>Create your own flashcards and revise anytime!</p>
+
+    <!-- Add Flashcard -->
+    <div class="add-card">
+
+        <input
+            type="text"
+            id="question"
+            placeholder="Enter Question"
+        >
+
+        <textarea
+            id="answer"
+            placeholder="Enter Answer"
+        ></textarea>
+
+        <button onclick="addCard()">
+            ➕ Add Flashcard
+        </button>
+
+    </div>
+
+    <hr>
+
+    <!-- Progress -->
+    <h3 id="counter">
+        No Flashcards Yet
+    </h3>
+
+    <!-- Flashcard -->
+    <div class="flashcard" onclick="flipCard()">
+
+        <div id="cardText">
+            Add your first flashcard to begin.
+        </div>
+
+    </div>
+
+    <!-- Controls -->
+    <div class="buttons">
+
+        <button onclick="previousCard()">
+            ⬅ Previous
+        </button>
+
+        <button onclick="nextCard()">
+            Next ➡
+        </button>
+
+    </div>
+
+    <div class="buttons">
+
+        <button onclick="deleteCard()">
+            🗑 Delete
+        </button>
+
+        <button onclick="resetCards()">
+            🔄 Reset
+        </button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

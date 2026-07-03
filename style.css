@@ -1,0 +1,151 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#4facfe,#00c6ff);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.container{
+    width:100%;
+    max-width:700px;
+    background:#fff;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+}
+
+h1{
+    text-align:center;
+    color:#333;
+}
+
+p{
+    text-align:center;
+    color:#666;
+    margin:10px 0 25px;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border:2px solid #ddd;
+    border-radius:8px;
+    font-size:16px;
+    outline:none;
+}
+
+input:focus,
+textarea:focus{
+    border-color:#2196f3;
+}
+
+textarea{
+    height:100px;
+    resize:none;
+}
+
+.add-card button{
+    width:100%;
+    padding:12px;
+    background:#2196f3;
+    color:#fff;
+    border:none;
+    border-radius:8px;
+    font-size:17px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.add-card button:hover{
+    background:#0b7dda;
+}
+
+hr{
+    margin:25px 0;
+}
+
+#counter{
+    text-align:center;
+    color:#007bff;
+    margin-bottom:20px;
+}
+
+.flashcard{
+    min-height:220px;
+    border:3px solid #2196f3;
+    border-radius:12px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:25px;
+    text-align:center;
+    cursor:pointer;
+    background:#f8fbff;
+    font-size:24px;
+    font-weight:bold;
+    transition:.3s;
+    user-select:none;
+}
+
+.flashcard:hover{
+    transform:scale(1.02);
+    background:#eef7ff;
+}
+
+.buttons{
+    display:flex;
+    gap:15px;
+    margin-top:20px;
+}
+
+.buttons button{
+    flex:1;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+    color:white;
+    transition:.3s;
+}
+
+.buttons button:nth-child(1){
+    background:#28a745;
+}
+
+.buttons button:nth-child(2){
+    background:#ff9800;
+}
+
+.buttons button:hover{
+    opacity:.9;
+    transform:translateY(-2px);
+}
+
+@media(max-width:600px){
+
+.container{
+    padding:20px;
+}
+
+.flashcard{
+    font-size:20px;
+    min-height:180px;
+}
+
+.buttons{
+    flex-direction:column;
+}
+
+}
